@@ -1,0 +1,11 @@
+# 忽略下载的论文 PDF 和 Python 缓存
+*.pdf
+__pycache__/
+.env
+
+# 忽略早期练习文件（里面写死了 API 密钥，防止泄露！）
+test.py
+router.py
+mentor.py
+mentor_v3.py
+mentor_v4.py

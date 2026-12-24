@@ -1,0 +1,5 @@
+streamlit
+langchain-deepseek
+langchain-core
+arxiv
+pypdf
